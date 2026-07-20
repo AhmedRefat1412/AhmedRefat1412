@@ -20,7 +20,6 @@
 
 <br/><br/>
 
-
 </div>
 
 ---
@@ -56,6 +55,7 @@ I work across the full data engineering stack:
   <img src="https://img.shields.io/badge/AWS%20Glue-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
   <img src="https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazonredshift&logoColor=white" />
   <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft%20Azure-0089D6?style=for-the-badge&logo=microsoftazure&logoColor=white" />
 </p>
 
 ### 🗄️ Databases
@@ -78,6 +78,7 @@ I work across the full data engineering stack:
   <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" />
   <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
   <img src="https://img.shields.io/badge/XGBoost-189ABF?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/LightGBM-9ACD32?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
 </p>
 
@@ -108,7 +109,32 @@ I work across the full data engineering stack:
 
 ---
 
-### ✈️ 2. NYC Flight Delay Prediction & Analytics Platform
+### ⚡ 2. EnergySentinel – Real-Time Energy Anomaly Detection Platform (Azure)
+
+> An end-to-end real-time Azure data engineering platform that simulates industrial energy monitoring using a streaming lakehouse architecture with live anomaly detection powered by a pre-trained ML model.
+
+**Tech:** Azure Functions · Azure Event Hubs · Azure Databricks · PySpark Structured Streaming · Delta Lake · Azure Data Lake Storage Gen2 · Azure Data Factory · Synapse Serverless SQL · LightGBM · Power BI
+
+<p align="center">
+  <img src="https://github.com/AhmedRefat1412/EnergySentinel-Real-Time-Energy-Anomaly-Detection-Platform-on-Azure/blob/main/EnergySentinel%20.drawio.png" width="80%" />
+</p>
+
+| Layer | Stack |
+|---|---|
+| Data Simulation | Azure Function → Event Hubs |
+| Streaming Pipeline | Event Hubs → Databricks (PySpark Structured Streaming) |
+| ML Layer | LightGBM (Real-Time Inference) |
+| Lakehouse | Bronze / Silver / Gold / Platinum (Medallion) |
+| Data Quality | Automated validation → Quarantine table |
+| Orchestration | Azure Data Factory |
+| Query Layer | Synapse Serverless SQL |
+| Visualization | Power BI |
+
+🔗 [View Project →](https://github.com/AhmedRefat1412/EnergySentinel-Real-Time-Energy-Anomaly-Detection-Platform-on-Azure)
+
+---
+
+### ✈️ 3. NYC Flight Delay Prediction & Analytics Platform
 
 > End-to-end platform combining **batch + real-time pipelines** to predict and analyze flight delays.
 
@@ -129,7 +155,7 @@ I work across the full data engineering stack:
 
 ---
 
-### 💰 3. End-to-End Financial Data Platform
+### 💰 4. End-to-End Financial Data Platform
 
 > A production-grade ELT pipeline for financial data with validation and warehouse modeling.
 
@@ -152,7 +178,7 @@ I work across the full data engineering stack:
 
 ---
 
-### 🚦 4. NYC Smart Traffic Data Pipeline
+### 🚦 5. NYC Smart Traffic Data Pipeline
 
 > A smart city pipeline combining **real-time + batch processing** for traffic analytics.
 
@@ -173,7 +199,7 @@ I work across the full data engineering stack:
 
 ---
 
-### 🛒 5. E-Commerce Data Engineering Pipeline
+### 🛒 6. E-Commerce Data Engineering Pipeline
 
 > A fully orchestrated ETL pipeline transforming raw data into a structured **Star Schema Data Warehouse**.
 
@@ -199,5 +225,5 @@ I work across the full data engineering stack:
 
 - 🔥 Advanced PySpark & Distributed Processing
 - ⚡ Real-Time Streaming Architectures (Kafka + Spark)
-- ☁️ AWS Data Engineering
+- ☁️ AWS & Azure Data Engineering
 - 🧠 Machine Learning in Data Pipelines
