@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=46&duration=4000&pause=2000&color=00D4FF&center=true&vCenter=true&width=700&height=80&lines=Ahmed+Refat" alt="Ahmed Refat" />
-</a>
+<h1>👋 Hi, I am Ahmed Refat</h1>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B388FF&center=true&vCenter=true&width=750&lines=Data+Engineer;Building+Scalable+Batch+%26+Real-Time+Pipelines;Lakehouse+%7C+Medallion+Architecture;AWS+%C2%B7+Azure+%C2%B7+Microsoft+Fabric" alt="Typing SVG" />
@@ -124,7 +122,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/Predictive-Telecom-Streaming-Lakehouse/blob/main/telecom_streem.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/Predictive-Telecom-Streaming-Lakehouse/main/telecom_streem.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -149,7 +147,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/EnergySentinel-Real-Time-Energy-Anomaly-Detection-Platform-on-Azure/blob/main/EnergySentinel%20.drawio.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/EnergySentinel-Real-Time-Energy-Anomaly-Detection-Platform-on-Azure/main/EnergySentinel%20.drawio.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -176,7 +174,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/Flight-Airline-Analytics-Platform/blob/main/doc/arcticture_digram/Flight%20%26%20Airline%20Analytics%20Platform.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/Flight-Airline-Analytics-Platform/main/doc/arcticture_digram/Flight%20%26%20Airline%20Analytics%20Platform.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -199,7 +197,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/Financial_data_platform/blob/main/docs/Financial_data_paltform.drawio.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/Financial_data_platform/main/docs/Financial_data_paltform.drawio.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -224,7 +222,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/NYC-Smart_Traffic_pipline/blob/main/docs/nyc%20_traffic.drawio.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/NYC-Smart_Traffic_pipline/main/docs/nyc%20_traffic.drawio.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -247,7 +245,7 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 </p>
 
 <p align="center">
-  <img src="https://github.com/AhmedRefat1412/ecommerce-data-pipeline/blob/main/docs/E-commerce%20Data%20piplines.drawio.png?raw=true" width="85%" />
+  <img src="https://raw.githubusercontent.com/AhmedRefat1412/ecommerce-data-pipeline/main/docs/E-commerce%20Data%20piplines.drawio.png" width="85%" />
 </p>
 
 | Layer | Stack |
@@ -259,24 +257,6 @@ I'm a **Data Engineer** who designs and builds **end-to-end data platforms**, fr
 | Orchestration | Airflow |
 
 🔗 **[View Project →](https://github.com/AhmedRefat1412/ecommerce-data-pipeline)**
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=AhmedRefat1412&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d4ff&icon_color=7b2ff7&text_color=ffffff" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedRefat1412&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f0c29&title_color=00d4ff&text_color=ffffff" />
-</div>
-
----
-
-## 🎯 Currently Focusing On
-
-- 🔥 Advanced PySpark & distributed processing
-- ⚡ Real-time streaming architectures (Kafka + Spark)
-- ☁️ AWS, Azure & Microsoft Fabric data engineering
-- 🧠 Machine learning inside data pipelines
 
 ---
 
